@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" width="1200" height="700">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#231326"/>
+      <stop offset="0.42" stop-color="#6d3346"/>
+      <stop offset="0.72" stop-color="#c8786d"/>
+      <stop offset="1" stop-color="#e8b18d"/>
+    </linearGradient>
+    <radialGradient id="sun" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#ffe3bd" stop-opacity=".95"/>
+      <stop offset=".55" stop-color="#f4b58e" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#f4b58e" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="road" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3a2029"/>
+      <stop offset="1" stop-color="#120b11"/>
+    </linearGradient>
+    <filter id="blur" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="18"/>
+    </filter>
+    <filter id="neon" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="8" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="700" fill="url(#sky)"/>
+  <circle cx="875" cy="230" r="190" fill="url(#sun)" filter="url(#blur)"/>
+  <circle cx="875" cy="230" r="72" fill="#ffd8ad" opacity=".75"/>
+
+  <path d="M0 430 L1200 355 L1200 700 L0 700Z" fill="#20121b"/>
+  <path d="M0 492 L1200 430 L1200 700 L0 700Z" fill="#160d14"/>
+  <path d="M0 700 L520 438 L680 438 L1200 700Z" fill="url(#road)"/>
+  <path d="M585 700 L600 438 L620 438 L650 700Z" fill="#e9cdbb" opacity=".16"/>
+  <g stroke="#f3d3af" stroke-width="3" stroke-dasharray="28 34" opacity=".45">
+    <path d="M600 470 L600 492"/><path d="M600 530 L600 566"/>
+    <path d="M600 620 L600 672"/>
+  </g>
+
+  <g>
+    <rect x="92" y="322" width="360" height="118" rx="6" fill="#2b1720"/>
+    <rect x="92" y="322" width="360" height="10" fill="#8e5a61" opacity=".7"/>
+    <g fill="#e9b9a3" opacity=".55">
+      <rect x="125" y="350" width="58" height="52" rx="3"/>
+      <rect x="205" y="350" width="58" height="52" rx="3"/>
+      <rect x="285" y="350" width="58" height="52" rx="3"/>
+      <rect x="365" y="350" width="58" height="52" rx="3"/>
+    </g>
+    <g filter="url(#neon)">
+      <rect x="170" y="215" width="210" height="84" rx="8" fill="none" stroke="#f0a8b5" stroke-width="3"/>
+      <text x="275" y="254" text-anchor="middle" font-family="Georgia,serif" font-size="25" letter-spacing="7" fill="#ffd5d4">MOTEL</text>
+      <text x="275" y="282" text-anchor="middle" font-family="ui-sans-serif,sans-serif" font-size="12" letter-spacing="5" fill="#9fe3dc">VACANCY</text>
+    </g>
+    <rect x="262" y="299" width="26" height="23" fill="#171017"/>
+  </g>
+
+  <g fill="#100912">
+    <path d="M1060 430 C1050 360 1055 300 1082 248 C1092 300 1090 360 1098 430Z"/>
+    <path d="M1082 252 C1030 232 1002 205 986 172 C1034 186 1066 214 1082 252Z"/>
+    <path d="M1082 252 C1128 226 1160 198 1176 166 C1130 181 1098 212 1082 252Z"/>
+    <path d="M1128 430 C1120 372 1124 326 1146 284 C1154 326 1152 374 1160 430Z"/>
+    <path d="M1146 286 C1104 270 1080 248 1066 220 C1104 232 1134 256 1146 286Z"/>
+    <path d="M1146 286 C1184 264 1208 242 1220 214 C1184 226 1158 252 1146 286Z"/>
+  </g>
+
+  <rect width="1200" height="700" fill="#2a1422" opacity=".12"/>
+</svg>

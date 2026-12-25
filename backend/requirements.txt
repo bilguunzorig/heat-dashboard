@@ -1,0 +1,9 @@
+Django==6.1.2
+djangorestframework==3.18.3
+djangorestframework_simplejwt==5.5.1
+django-cors-headers==4.9.0
+django-jazzmin==3.0.5
+paho-mqtt==2.1.0
+grpcio==1.85.4
+chirpstack-api==4.20.0
+protobuf==7.36.2

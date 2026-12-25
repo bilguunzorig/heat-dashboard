@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" width="800" height="1000">
+  <defs>
+    <linearGradient id="room" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2a1621"/>
+      <stop offset=".5" stop-color="#5a2e3c"/>
+      <stop offset="1" stop-color="#170d14"/>
+    </linearGradient>
+    <linearGradient id="curtain" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e8c1ac" stop-opacity=".42"/>
+      <stop offset="1" stop-color="#8b4c5a" stop-opacity=".08"/>
+    </linearGradient>
+    <linearGradient id="skin" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#d7a08f"/>
+      <stop offset=".6" stop-color="#a96f6c"/>
+      <stop offset="1" stop-color="#703f4a"/>
+    </linearGradient>
+    <linearGradient id="lace" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f2e4d5"/>
+      <stop offset="1" stop-color="#9c7477"/>
+    </linearGradient>
+    <filter id="soft" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="22"/></filter>
+    <filter id="halo" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="10" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <rect width="800" height="1000" fill="url(#room)"/>
+  <circle cx="600" cy="240" r="180" fill="#e6a389" opacity=".22" filter="url(#soft)"/>
+  <path d="M0 0 H280 C250 230 260 470 300 720 C210 640 120 500 0 430Z" fill="url(#curtain)"/>
+  <path d="M800 0 H560 C590 230 580 470 540 720 C630 640 720 500 800 430Z" fill="url(#curtain)" opacity=".75"/>
+
+  <path d="M252 1000 C270 760 320 640 400 600 C480 640 530 760 548 1000Z" fill="#1a0f16"/>
+  <path d="M292 1000 C306 806 340 704 400 668 C460 704 494 806 508 1000Z" fill="url(#lace)" opacity=".92"/>
+  <path d="M350 640 L350 720 Q400 752 450 720 L450 640Z" fill="url(#skin)"/>
+
+  <path d="M400 205 C478 205 530 268 530 352 C530 432 480 500 400 520 C320 500 270 432 270 352 C270 268 322 205 400 205Z" fill="url(#skin)"/>
+  <path d="M262 350 C246 240 306 154 400 148 C494 154 554 240 538 350 C520 300 500 272 470 252 C440 286 360 286 330 252 C300 272 280 300 262 350Z" fill="#160b12"/>
+  <path d="M266 330 C230 442 258 570 318 656 C286 540 300 440 330 372Z" fill="#160b12"/>
+  <path d="M534 330 C570 442 542 570 482 656 C514 540 500 440 470 372Z" fill="#160b12"/>
+  <path d="M320 250 C356 278 444 278 480 250 C468 226 440 212 400 212 C360 212 332 226 320 250Z" fill="#160b12"/>
+  <path d="M348 354 Q368 344 388 354" stroke="#301722" stroke-width="5" fill="none" stroke-linecap="round"/>
+  <path d="M412 354 Q432 344 452 354" stroke="#301722" stroke-width="5" fill="none" stroke-linecap="round"/>
+  <path d="M378 442 Q400 456 422 442" stroke="#5c2d37" stroke-width="4" fill="none" stroke-linecap="round"/>
+
+  <g fill="#f0e2d2" opacity=".55">
+    <circle cx="332" cy="760" r="7"/><circle cx="368" cy="800" r="5"/><circle cx="400" cy="744" r="6"/>
+    <circle cx="432" cy="800" r="5"/><circle cx="468" cy="760" r="7"/>
+  </g>
+
+  <g filter="url(#halo)">
+    <rect x="112" y="548" width="12" height="330" rx="6" fill="#d8bfae" opacity=".7"/>
+    <path d="M118 548 C92 506 96 456 118 426 C140 456 144 506 118 548Z" fill="#e7c7b4" opacity=".85"/>
+    <g stroke="#e7c7b4" stroke-width="2" opacity=".6">
+      <path d="M96 462 H140"/><path d="M94 480 H142"/><path d="M96 498 H140"/><path d="M98 516 H138"/>
+    </g>
+  </g>
+
+  <rect width="800" height="1000" fill="#2a101d" opacity=".1"/>
+</svg>

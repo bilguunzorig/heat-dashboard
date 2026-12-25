@@ -1,0 +1,29 @@
+﻿{% extends "admin/index.html" %}
+
+{% block content %}
+{% if not app_label or app_label == "api" %}
+<div class="col-12">
+  <div class="card mb-3">
+    <div class="card-header"><h5 class="m-0">Дата оруулах</h5></div>
+    <div class="card-body">
+      <form method="post" enctype="multipart/form-data">
+        {% csrf_token %}
+        <div class="input-group">
+          <input type="file" name="file" accept=".json,.txt,application/json" class="form-control" required>
+          <button type="submit" class="btn btn-primary">Оруулах</button>
+        </div>
+      </form>
+      {% if import_result %}
+        <h6 class="mt-3">Нийт {{ import_result.total }} event боловсруулав</h6>
+        <ul class="mb-0">
+          {% for key, value in import_result.counts.items %}
+            <li>{{ key }}: <b>{{ value }}</b></li>
+          {% endfor %}
+        </ul>
+      {% endif %}
+    </div>
+  </div>
+</div>
+{% endif %}
+{{ block.super }}
+{% endblock %}
